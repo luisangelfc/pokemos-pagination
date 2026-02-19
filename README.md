@@ -18,6 +18,6 @@ Aplicación web que consume la API pública de Pokémon para mostrar resultados 
 * PokeAPI - https://pokeapi.co/docs/v2
 
 ## Demo de la aplicación:
-poke-pagination-angel.netlify.app
+https://poke-pagination-angel.netlify.app
 
 ¡Gracias!
